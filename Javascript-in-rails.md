@@ -1,0 +1,1 @@
+[js in rails](http://rusrails.ru/working-with-javascript-in-rails)

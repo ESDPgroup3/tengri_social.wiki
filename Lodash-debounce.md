@@ -1,3 +1,12 @@
+Подключаем чем в Gemfile:
+
+gem 'lodash-rails'
+
+добавляем библиотеку в  app/assets/javascripts/application.js:
+
+//= require lodash
+
+-------------------
 [ loadsh debounce](https://learn.javascript.ru/task/debounce)
 Вызов не чаще чем в N миллисекунд
 важность: 5

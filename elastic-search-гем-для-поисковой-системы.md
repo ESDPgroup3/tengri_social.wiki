@@ -1,0 +1,2 @@
+[elastic search](https://medium.com/@kopilov.vlad/полнотекстовый-мульти-модельный-поиск-в-rails-c-помощью-elasticsearch-5e150a55bd06) 
+по рекомендации Павла лучше подключить через [gem 'searchkick'](https://dzone.com/articles/searchkick-using-rails-and-elasticsearch-for-smart)
